@@ -11,11 +11,17 @@ Written assignments:
 1. [Assignment 4a](Doc/226Asn5GamePitch.md) - My game pitch
 2. [Assignment 4b (link submitted for DMA226 used Asn6)](Doc/226Asn6ProductionOfGamePitchC.md) - Production plan for student pitch ID#:C
 
+# Assignment 7
+
+**Goal**: Checkpoint 1, complete 25% of final project. Include FirstPerson camera and 2 switches.
+
+**Where to play**: On a windows device run [TODOdma226wk2.exe in tag asn7's .zip](https://github.com/Feddas/TestUnreal2/releases/download/asn7/TODO.zip)
+
 # Assignment 6
 
 **Goal**: Block out [Pitch C (Asn4b)](Doc/226Asn6ProductionOfGamePitchC.md)'s forest level. Don't have any empty voids of nothing-ness in the distance and have some color coding.
 
-**Where to play**: On a windows device run [TODOdma226wk2.exe in tag asn6's .zip](https://github.com/Feddas/TestUnreal2/releases/download/asn6/TODO.zip)
+**Where to play**: On a windows device run [dma226wk2.exe in tag asn6's .zip](https://github.com/Feddas/TestUnreal2/releases/download/asn6/ShawnFeatherly_DMA226_Blockmesh_Basics.zip)
 
 # Assignment 5
 
