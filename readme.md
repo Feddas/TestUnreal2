@@ -12,11 +12,19 @@
 1. [Assignment 4a](Doc/226Asn5GamePitch.md) - My game pitch
 2. [Assignment 4b (link submitted for DMA226 used Asn6)](Doc/226Asn6ProductionOfGamePitchC.md) - Production plan for student pitch ID#:C
 
+## Assignment 9
+
+**Goal**: Final project.
+
+Differences since checkpoint 2; Walk faster, draw bridge redone, cat no longer looks as pet-able, press e to chip tree's and stone's, mountain collider reapplied.
+
+**Where to play**: On a windows device run [dma226wk2.exe in tag asn9's .zip](https://github.com/Feddas/TestUnreal2/releases/download/asn9/ShawnFeatherly_Final.zip)
+
 ## Assignment 8
 
 **Goal**: Checkpoint 2, complete 66% of final project.
 
-**Where to play**: On a windows device run [TODOdma226wk2.exe in tag asn8's .zip](https://github.com/Feddas/TestUnreal2/releases/download/asn8/TODO.zip)
+**Where to play**: On a windows device run [dma226wk2.exe in tag asn8's .zip](https://github.com/Feddas/TestUnreal2/releases/download/asn8/ShawnFeatherly_DMA226_Checkpoint2.zip)
 
 ## Assignment 7
 
